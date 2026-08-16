@@ -1,0 +1,2206 @@
+UAE AUTO BAZAAR
+PRECISE MASTER PLAN v3.0
+Marketplace + Auction Bidding + Recovery + Repair + Logistics + Security
+Technology: React.js + Laravel + MySQL + cPanel
+Date: 16 August 2026
+
+======================================================================
+1. PROJECT PURPOSE
+======================================================================
+
+UAE AUTO BAZAAR is a UAE-based automotive marketplace, auction-access,
+transaction coordination, recovery, repair and international logistics platform.
+
+The platform is designed mainly for international buyers who want to buy vehicles
+from the UAE remotely and need transparency, trust and one clear workflow from
+discovery to final delivery.
+
+The platform is not only a vehicle-listing website.
+
+Its purpose is to connect:
+
+- UAE Sellers / Showrooms
+- Influencers
+- Platform Brokers
+- UAE Auction Companies
+- International Buyers
+- Recovery Providers
+- Garages
+- Logistics Companies
+- UAE AUTO BAZAAR operations and finance teams
+
+The platform should make the transaction easier and more profitable for every
+participant.
+
+======================================================================
+2. WIN-WIN VALUE PROPOSITION
+======================================================================
+
+SELLER / SHOWROOM
+- Reaches a much larger audience beyond local UAE walk-in customers.
+- Gets international leads without having to manage every foreign customer.
+- Can sell more inventory.
+- Broker can handle the foreign buyer and transaction process.
+
+BROKER
+- Receives platform-assigned transactions.
+- Earns from completed orders according to the platform fee model.
+- Does not need to find every customer personally.
+
+INFLUENCER
+- Can register and build a verified professional profile.
+- Gets access to more audience.
+- Can advertise cars found in UAE showrooms, yards and auctions.
+- Can earn from customers who come through the Influencer.
+- Builds public ratings, completed sales and credibility.
+
+AUCTION COMPANY
+- Gains more buyers through UAE AUTO BAZAAR.
+- Receives more bidding activity and potentially more sold vehicles.
+- Can access international demand through one controlled UAE corporate relationship,
+  subject to formal B2B approval.
+
+BUYER
+- Can see what vehicle they are bidding on or buying.
+- Can see VIN, photos, videos, condition, auction lot information, current bid,
+  responsible operator, costs and order progress.
+- Can bid remotely under controlled bidding-power rules.
+- Can receive repair, recovery and logistics coordination.
+- Can track the vehicle from purchase until delivery.
+
+LOGISTICS COMPANY
+- Receives qualified customers who already purchased a vehicle.
+- Can publish route prices and delivery times.
+- Can win more transport orders.
+
+UAE AUTO BAZAAR
+- Earns subscription and service revenue.
+- Builds the ecosystem and transaction infrastructure.
+- Creates a trusted international gateway into the UAE vehicle market.
+
+Core message:
+
+MORE EXPOSURE FOR SELLERS.
+MORE TRANSACTIONS FOR BROKERS.
+MORE AUDIENCE AND INCOME FOR INFLUENCERS.
+MORE BIDDERS FOR AUCTION COMPANIES.
+MORE CUSTOMERS FOR LOGISTICS COMPANIES.
+MORE TRANSPARENCY AND ACCESS FOR BUYERS.
+
+======================================================================
+3. PLATFORM ROLES
+======================================================================
+
+3.1 SUPER ADMIN
+
+Super Admin has the highest level of control.
+
+Super Admin can:
+
+- Create Brokers.
+- Create employees/admin staff.
+- Approve or reject Influencers.
+- Approve or reject Sellers.
+- Approve or reject Logistics Companies.
+- Configure subscriptions.
+- Configure auction-company rules.
+- Configure security ratios.
+- Configure bidding-power formulas.
+- Configure post-win payment rules.
+- Configure service fees.
+- Configure storage rules.
+- Configure default rules.
+- Configure KYC rules.
+- Configure payment methods.
+- Configure permissions.
+- View and control all orders.
+- Reassign orders.
+- Suspend accounts.
+- Manage disputes.
+- Manage financial adjustments.
+- View audit logs.
+- Disable an auction provider during an incident.
+- Disable bidding, payments or withdrawals in emergencies.
+
+3.2 EMPLOYEE / ADMIN STAFF
+
+Employee accounts are created only by Super Admin.
+
+Possible employee permissions:
+
+- Broker
+- Finance
+- KYC
+- Customer Support
+- Operations
+- Logistics Support
+- Content Moderator
+- Risk / Compliance
+- Technical Support
+
+Employees only receive the permissions necessary for their job.
+
+3.3 BROKER
+
+IMPORTANT RULE:
+
+BROKERS CANNOT SELF-REGISTER.
+
+A Broker account is created only by Super Admin.
+
+Reason:
+
+A Broker can handle sensitive information and operational tasks such as:
+
+- Customer contact information
+- Seller/showroom private details
+- Auction wins
+- Payment coordination
+- Recovery
+- Repair
+- Vehicle release
+- Logistics handover
+
+Broker handles:
+
+- Seller/showroom-originated orders
+- Direct marketplace orders
+- Direct/random platform auction wins
+- Orders reassigned by Super Admin
+
+3.4 INFLUENCER
+
+Influencers CAN self-register.
+
+However:
+
+REGISTRATION DOES NOT MEAN IMMEDIATE ACCESS.
+
+Required flow:
+
+Influencer Registration
+-> Email/Phone Verification
+-> KYC Submission
+-> Super Admin Review
+-> Approved / Rejected / More Information Required
+-> Account Activated
+
+Until approved, the Influencer cannot:
+
+- Publish active listings
+- Receive live customer orders
+- Handle transaction money
+- Manage auction-related customer orders
+- Receive platform payouts
+
+Influencer KYC should include:
+
+- Full legal name
+- Display name
+- Profile image
+- Passport / Emirates ID where applicable
+- Selfie / identity verification
+- UAE phone
+- Email
+- WhatsApp
+- Telegram
+- UAE location/address
+- Nationality
+- Social-media accounts
+- Languages
+- Acceptance of platform terms
+
+Possible statuses:
+
+- Pending Verification
+- More Information Required
+- Verified
+- Trusted
+- Restricted
+- Suspended
+- Rejected
+- Under Investigation
+
+3.5 SELLER / SHOWROOM
+
+Seller can self-register.
+
+Seller registration requires Super Admin approval.
+
+Seller provides:
+
+- Legal company name
+- Trading name
+- Trade licence
+- Licence expiry
+- Owner/manager
+- Phone
+- Email
+- WhatsApp
+- Telegram
+- Address
+- Website
+- Social media
+- Company description
+
+Seller can list vehicles.
+
+Seller does not normally manage the international buyer transaction.
+
+Seller-originated Customer
+-> Broker handles the transaction.
+
+3.6 CUSTOMER / USER
+
+Customer can self-register.
+
+Basic registration:
+
+- Full name
+- Phone
+- Email
+- Country
+- City / Region
+- Preferred language
+- WhatsApp
+- Telegram
+- Password / authentication
+
+Enhanced KYC can be required for:
+
+- Auction participation
+- Higher transaction values
+- Wallet funding
+- Withdrawals
+- Certain countries
+- Certain payment methods
+
+3.7 LOGISTICS COMPANY
+
+Logistics Company can self-register.
+
+Super Admin approval required.
+
+Required:
+
+- Legal company name
+- Trade licence
+- Manager
+- Phone
+- Email
+- WhatsApp
+- Telegram
+- Address
+- Countries served
+- Routes
+- Prices
+- Estimated delivery times
+- Transport methods
+
+3.8 GUEST
+
+Guest can browse.
+
+Guest must register before:
+
+- Ask to Contact
+- Buy Now
+- Bidding
+- Funding
+- Repair approval
+- Logistics selection
+- Review submission
+
+======================================================================
+4. RESPONSIBILITY ASSIGNMENT
+======================================================================
+
+One order should have one primary responsible operator.
+
+Influencer listing
+-> Influencer
+
+Influencer auction referral
+-> Influencer
+
+Seller/showroom listing
+-> Broker
+
+Direct marketplace listing
+-> Broker
+
+Direct/random platform auction win
+-> Broker
+
+If Influencer/Broker fails
+-> Super Admin can reassign to another Broker
+
+Customer must always know who is responsible.
+
+======================================================================
+5. MARKETPLACE LISTINGS
+======================================================================
+
+Vehicle fields:
+
+- Make
+- Model
+- Trim
+- Year
+- VIN
+- Stock number
+- Mileage
+- Engine
+- Fuel
+- Transmission
+- Drive type
+- UAE / GCC / import specification
+- Exterior colour
+- Interior colour
+- Seats
+- Condition
+- Starts
+- Drives
+- Keys
+- Airbags
+- Damage areas
+- Mechanical notes
+- Photos
+- Videos
+- VIN photo
+- Odometer photo
+- Damage photos
+- Price
+- Currency
+- Fixed / negotiable
+- Export price
+- Recovery availability
+- Recovery price
+- Notes
+
+Vehicle condition examples:
+
+- New
+- Used
+- Salvage
+- Accident damaged
+- Accident repaired
+- Flood damaged
+- Mechanical damage
+- Non-running
+- Rebuilt
+- Other
+
+======================================================================
+6. CUSTOMER-FACING VEHICLE PAGE
+======================================================================
+
+Customer should see the responsible person prominently.
+
+Example:
+
+Toyota Camry 2021
+Price: AED 30,000
+
+Handled by:
+Ahmed Karimov
+Influencer
+Rating: 4.8
+Completed orders: 127
+Service charge: AED 1,200
+
+[ ASK TO CONTACT ]
+[ BUY NOW ]
+
+Underlying showroom contact information may remain private.
+
+======================================================================
+7. ASK TO CONTACT FLOW
+======================================================================
+
+1. Customer clicks Ask to Contact.
+2. Guest must register.
+3. Lead is created.
+4. Responsible Influencer/Broker receives notification.
+5. Operator sees:
+   - Customer details
+   - Vehicle
+   - Private underlying seller/showroom details
+6. Operator confirms availability.
+7. Operator contacts Customer.
+8. Lead may convert into an Order.
+
+Lead statuses:
+
+NEW
+SELLER_CONTACTED
+AVAILABILITY_CONFIRMED
+CUSTOMER_CONTACTED
+NEGOTIATING
+READY_TO_BUY
+CONVERTED
+CLOSED
+
+======================================================================
+8. BUY NOW FLOW
+======================================================================
+
+Buy Now should NOT blindly charge full money immediately.
+
+Flow:
+
+Customer clicks Buy Now
+-> Pending Order
+-> Operator confirms availability and price
+-> Customer sees confirmed total
+-> Payment requested
+-> Payment confirmed
+-> Vehicle purchased
+
+If vehicle is unavailable:
+
+- Customer notified
+- Order cancelled
+- Temporary authorization/hold released
+
+If Seller changes price:
+
+- Revised price shown
+- Customer must explicitly approve
+- No silent price change
+
+======================================================================
+9. VEHICLE CUSTODY
+======================================================================
+
+Influencer/Broker coordinates the vehicle.
+
+Influencer/Broker should NOT normally drive or personally use the Customer's car.
+
+Normal physical chain:
+
+Auction / Showroom
+-> Recovery Truck
+-> Garage if required
+-> Recovery Truck
+-> Logistics Company
+-> Customer
+
+Handover evidence:
+
+Auction/showroom -> recovery:
+- Vehicle photo/video
+- Recovery truck
+- Truck plate
+- VIN/lot where practical
+
+Recovery -> garage:
+- Vehicle unloading
+- Truck plate
+- Garage name/sign where possible
+
+After repair:
+- Before photos
+- After photos
+- Invoice / repair evidence
+
+Garage -> recovery:
+- Loading evidence
+- Truck plate
+- Destination
+
+Recovery -> logistics:
+- Handover evidence
+- Logistics identity
+
+Logistics:
+- Marks Vehicle Received
+
+All evidence should be timestamped.
+
+======================================================================
+10. SALVAGE / REPAIR WORKFLOW
+======================================================================
+
+Customer options:
+
+1. Export As-Is
+2. Request Repair Quote
+3. Repair Before Export
+
+Garage does not need an account in MVP.
+
+Influencer/Broker contacts garage manually.
+
+Repair quote fields:
+
+- Garage name
+- Contact
+- Location
+- Amount
+- Currency
+- Estimated time
+- Parts/labour notes
+- Quote file/photo
+- Expiry
+- Customer decision
+
+Flow:
+
+Vehicle purchased
+-> Repair needed?
+-> Operator obtains quote
+-> Customer sees quote
+-> Customer approves/rejects
+-> Payment required
+-> Repair starts only after payment
+-> Repair completed
+-> Evidence uploaded
+-> Vehicle Ready for Logistics
+
+If Customer rejects:
+
+- No repair
+- Ask for another quote
+- Or export as-is if possible
+
+If Customer approves but does not pay:
+
+- Repair remains Awaiting Funding
+- Garage does not start
+
+======================================================================
+11. RECOVERY
+======================================================================
+
+Recovery may come from:
+
+- Auction
+- Seller
+- External recovery provider
+- Operator-arranged provider
+
+Recovery company does not need platform registration in MVP.
+
+Record:
+
+- Provider
+- Phone
+- Truck plate
+- Pickup location
+- Destination
+- Price
+- Timestamp
+- Evidence
+
+======================================================================
+12. LOGISTICS MARKETPLACE
+======================================================================
+
+Customer chooses the logistics company.
+
+Pricing structure:
+
+Country
+-> Region
+-> City
+
+Fields:
+
+- Price
+- Currency
+- Average days
+- Minimum days
+- Maximum days
+- Transport method
+- Availability
+- Notes
+
+Flow:
+
+Vehicle Ready for Logistics
+-> Customer compares providers
+-> Customer selects provider
+-> Logistics receives request
+-> Accept / Decline
+
+If accepted:
+
+- Customer notified
+- Operator notified
+- Handover arranged
+- Logistics marks Vehicle Received
+
+Statuses:
+
+ACCEPTED
+VEHICLE_RECEIVED
+DOCS_PREPARING
+SCHEDULED
+DISPATCHED
+IN_TRANSIT
+ARRIVED_DESTINATION_COUNTRY
+CUSTOMS
+INLAND_DELIVERY
+DELIVERED
+
+======================================================================
+13. AUCTION ARCHITECTURE
+======================================================================
+
+Hierarchy:
+
+Auction Company
+-> Auction Event
+-> Lane
+-> Lot / Vehicle
+
+Example:
+
+Al Qaryah
+-> Auction F
+   -> Lane A
+      -> Lot 101 Toyota Camry
+      -> Lot 102 Nissan Patrol
+   -> Lane B
+      -> Lot 201 Lexus
+
+Auction F / Auction H
+= Auction Events
+
+Lane A / Lane B
+= streams inside an Auction Event
+
+Multiple lanes may run simultaneously.
+
+======================================================================
+14. AUCTION PROVIDER ARCHITECTURE
+======================================================================
+
+Laravel should use a provider adapter.
+
+AuctionProvider methods may include:
+
+- getAuctions()
+- getEvents()
+- getLanes()
+- getLots()
+- getCurrentBid()
+- getMinimumNextBid()
+- placeBid()
+- getBidStatus()
+- getAuctionResult()
+- getInvoice()
+- getPaymentStatus()
+- getGatePass()
+
+Start with:
+
+DemoAuctionProvider
+
+Later:
+
+AlQaryahProvider
+MarhabaProvider
+EmiratesAuctionProvider
+
+Only use real live bidding when officially authorized.
+
+======================================================================
+15. MASTER BIDDER MODEL
+======================================================================
+
+Desired future structure:
+
+Customer
+-> UAE AUTO BAZAAR internal bidding engine
+-> UAE AUTO BAZAAR corporate/master bidder account
+-> External Auction Company
+
+External auction sees UAE AUTO BAZAAR as bidder.
+
+UAE AUTO BAZAAR internally knows:
+
+- Customer identity
+- KYC
+- Auction-company security pool
+- Bidding power
+- Active exposure
+- Pre-bids
+- Live bids
+- Referral source
+- Responsible Influencer/Broker
+- Payments
+- Winning orders
+
+IMPORTANT:
+
+This model requires written B2B authorization from each auction company.
+
+======================================================================
+16. SEPARATE AUCTION-COMPANY SECURITY POOLS
+======================================================================
+
+There is one Customer wallet.
+
+Inside it:
+
+AVAILABLE BALANCE
+
+FROZEN AL QARYAH SECURITY
+FROZEN MARHABA SECURITY
+FROZEN EMIRATES AUCTION SECURITY
+
+They are separate.
+
+Al Qaryah money cannot automatically fund Marhaba.
+
+Reason:
+
+Every auction company may have different:
+
+- Deposit rules
+- Bidding limits
+- Payment deadlines
+- Fees
+- Storage rules
+- Default rules
+
+======================================================================
+17. REUSABLE BIDDING POWER
+======================================================================
+
+Within one auction company, Customer can retain bidding power across different
+events and different days.
+
+Example:
+
+John freezes AED 25,000 in Al Qaryah security.
+
+Internal platform rule:
+
+25% security
+= 4x bidding power
+
+Therefore:
+
+AED 25,000 security
+= AED 100,000 Al Qaryah power
+
+This can be used:
+
+- Today
+- Tomorrow
+- Auction F
+- Auction H
+- Lane A
+- Lane B
+
+provided total exposure stays within power.
+
+======================================================================
+18. LIVE BID + PRE-BID EXPOSURE
+======================================================================
+
+Every car John could still win uses bidding power.
+
+Example:
+
+Total Al Qaryah power: AED 100,000
+
+Live Camry:
+John highest at AED 30,000
+
+Lexus pre-bid maximum:
+AED 40,000
+
+Exposure:
+
+AED 30,000
++ AED 40,000
+= AED 70,000
+
+Available:
+
+AED 100,000
+- AED 70,000
+= AED 30,000
+
+If John is outbid on Camry:
+
+AED 30,000 exposure is released.
+
+Available becomes:
+
+AED 60,000
+
+IMPORTANT:
+
+For pre-bid, reserve the MAXIMUM pre-bid amount.
+
+======================================================================
+19. MULTIPLE VEHICLES
+======================================================================
+
+Example:
+
+Total power: AED 100,000
+
+Camry highest: AED 30,000
+Patrol highest: AED 45,000
+Lexus pre-bid max: AED 20,000
+
+Total exposure:
+AED 95,000
+
+Available:
+AED 5,000
+
+The system assumes John can win all active positions.
+
+======================================================================
+20. INCREASING BIDDING POWER
+======================================================================
+
+Example:
+
+Current security: AED 25,000
+Current power: AED 100,000
+
+John wants +AED 20,000 power.
+
+At 25%:
+
+Extra security required:
+AED 5,000
+
+After confirmed allocation:
+
+Security:
+AED 30,000
+
+Power:
+AED 120,000
+
+Pending payment must NOT count as bidding power.
+
+======================================================================
+21. WINNING EXAMPLE
+======================================================================
+
+Starting:
+
+Frozen Al Qaryah security:
+AED 25,000
+
+Total power:
+AED 100,000
+
+John wins:
+AED 30,000
+
+25% consumed:
+AED 7,500
+
+Working allocation assumption:
+
+AED 6,000
+= 20% initial auction payment
+
+AED 1,500
+= additional vehicle allocation
+
+Remaining frozen security:
+
+AED 25,000
+- AED 7,500
+= AED 17,500
+
+New reusable power:
+
+AED 17,500 / 25%
+= AED 70,000
+
+Remaining vehicle price:
+
+AED 30,000
+- AED 7,500
+= AED 22,500
+
+Then add:
+
+- Official auction fee
+- VAT if applicable
+- Documentation fee
+- Recovery
+- Platform/Broker service fee
+- Repair if required
+- Logistics later
+
+IMPORTANT:
+
+20% post-win payment is a working assumption until formally confirmed.
+
+======================================================================
+22. SECOND WIN EXAMPLE
+======================================================================
+
+After first win:
+
+Frozen security:
+AED 17,500
+
+Power:
+AED 70,000
+
+Second car win:
+AED 40,000
+
+25% consumed:
+AED 10,000
+
+Remaining security:
+AED 7,500
+
+Remaining power:
+AED 30,000
+
+Remaining second-car balance:
+AED 30,000
+plus official costs.
+
+======================================================================
+23. WIN WHILE PRE-BID IS STILL ACTIVE
+======================================================================
+
+Before:
+
+Power: AED 100,000
+
+Car A live exposure:
+AED 30,000
+
+Car B pre-bid:
+AED 40,000
+
+Car A wins at AED 30,000.
+
+Security is reduced.
+
+New total reusable power:
+AED 70,000
+
+Car B pre-bid still reserves:
+AED 40,000
+
+Available power:
+AED 30,000
+
+======================================================================
+24. WIN ACROSS MULTIPLE EVENTS
+======================================================================
+
+Auction F and Auction H are both Al Qaryah Auction Events.
+
+They share the Al Qaryah security pool.
+
+Example:
+
+Auction F exposure:
+AED 40,000
+
+Auction H pre-bid:
+AED 30,000
+
+Combined:
+AED 70,000
+
+If total power is AED 100,000:
+
+Available:
+AED 30,000
+
+======================================================================
+25. AUCTION WIN WORKFLOW
+======================================================================
+
+1. Provider confirms winning result.
+2. Winning Order created.
+3. Auction company/event/lane/lot/VIN linked.
+4. Customer linked.
+5. Referral source linked.
+6. Responsible operator assigned.
+7. Security portion consumed.
+8. Customer receives "You Won".
+9. Admin/Finance receives HIGH PRIORITY payment task.
+10. Influencer/Broker receives operational task.
+11. Official invoice requested/fetched.
+12. Amount due calculated.
+13. Customer pays remaining amount.
+14. Auction payment completed.
+15. Receipt stored.
+16. Gate pass/release stored.
+17. Recovery starts.
+18. Repair if approved.
+19. Logistics.
+20. Delivery.
+
+======================================================================
+26. FEES
+======================================================================
+
+Always separate:
+
+- Hammer price
+- Auction buyer/service fee
+- VAT
+- Documentation/ownership fee
+- Storage
+- Recovery
+- Repair
+- International logistics
+- UAE AUTO BAZAAR service fee
+- Influencer/Broker service fee
+
+Do NOT guess final official auction charges.
+
+Before win:
+Estimated values may be shown.
+
+After win:
+Use official API/invoice.
+
+Working platform auction service fee:
+
+No repair:
+USD 200
+
+Repair required:
+USD 300
+
+Both configurable.
+
+======================================================================
+27. DEFAULT
+======================================================================
+
+If Customer wins but refuses to pay:
+
+- Mark Buyer Default / Purchase Default
+- Freeze connected security
+- Suspend auction privileges
+- Calculate actual provider penalties
+- Calculate storage
+- Calculate valid default charges
+- Apply security only under accepted legal terms
+- Escalate remaining balance/dispute
+
+Do not automatically confiscate all security unless legally allowed.
+
+======================================================================
+28. STORAGE
+======================================================================
+
+Per auction company configure:
+
+- Free days
+- Daily rate
+- Grace period
+- Start timestamp
+- Warning schedule
+- Escalation date
+- Who pays
+- Default behavior
+
+Never hard-code a rule that can differ by provider/account.
+
+======================================================================
+29. WALLET LEDGER
+======================================================================
+
+Customer wallet should be a ledger.
+
+Possible ledger states:
+
+AVAILABLE
+FROZEN_AL_QARYAH
+FROZEN_MARHABA
+FROZEN_EMIRATES
+ORDER_ALLOCATED
+PENDING_SETTLEMENT
+REFUNDABLE
+WITHDRAWAL_PENDING
+WITHDRAWN
+
+Never manually edit a balance without creating a ledger entry.
+
+Each ledger entry:
+
+- Transaction ID
+- Customer
+- Amount
+- Currency
+- Type
+- Source
+- Destination
+- Linked order
+- Linked auction company
+- Linked lot
+- Provider reference
+- Timestamp
+- Actor
+- Status
+- Notes
+
+======================================================================
+30. SUBSCRIPTIONS
+======================================================================
+
+Working defaults:
+
+Influencer:
+AED 2,000
+
+Broker:
+AED 2,000
+NOTE: Broker is Super-Admin-created, so Admin can waive subscription for internal Brokers.
+
+Logistics Company:
+AED 1,600
+
+Customer:
+Free
+
+All values configurable.
+
+Admin controls:
+
+- Monthly/yearly period
+- Trial
+- Discount
+- Promotion
+- Waiver
+- Expiry
+- Grace period
+- Account-specific pricing
+
+======================================================================
+31. TECHNOLOGY STACK
+======================================================================
+
+FINAL CURRENT TECHNICAL DIRECTION:
+
+FRONTEND:
+React.js + Vite
+
+BACKEND:
+Laravel REST API
+
+DATABASE:
+MySQL
+
+SERVER / CONTROL:
+cPanel
+
+WEBSERVER:
+Apache or LiteSpeed depending on host
+
+ADMIN:
+React Super Admin dashboard
+
+ARCHITECTURE:
+API-first modular monolith
+
+Do NOT start with microservices.
+
+Suggested Laravel modules:
+
+- Auth
+- Users
+- Roles
+- KYC
+- Marketplace
+- Sellers
+- Influencers
+- Brokers
+- Auctions
+- Wallet
+- Payments
+- Orders
+- Recovery
+- Repairs
+- Logistics
+- Subscriptions
+- Notifications
+- Disputes
+- Admin
+- Audit
+- Risk
+
+======================================================================
+32. HOSTING STRUCTURE
+======================================================================
+
+Preferred:
+
+www.uaeautobazaar.com
+-> React frontend
+
+api.uaeautobazaar.com
+-> Laravel API
+
+MySQL
+-> cPanel / phpMyAdmin
+
+IMPORTANT:
+
+Laravel private files should not be directly web-accessible.
+
+Safer conceptual structure:
+
+/home/account/
+    laravel/
+        app/
+        config/
+        storage/
+        vendor/
+        .env
+        ...
+
+api subdomain document root
+-> Laravel /public only
+
+React production build
+-> frontend domain public directory
+
+Never expose:
+
+- .env
+- config secrets
+- vendor
+- storage private files
+- source code
+- API keys
+
+======================================================================
+33. SECURITY, FINANCIAL INTEGRITY AND FRAUD PREVENTION
+======================================================================
+
+SECURITY IS A CORE PROJECT REQUIREMENT.
+
+The platform will handle:
+
+- KYC
+- Customer identity documents
+- Wallet balances
+- Frozen auction security
+- Live bids
+- Pre-bids
+- Auction wins
+- Seller information
+- Payments
+- Vehicle documents
+- Recovery evidence
+- Logistics information
+- Admin controls
+
+Therefore security must be built into the architecture from the beginning.
+
+CORE RULE:
+
+ANYTHING RELATED TO MONEY, BIDS, PERMISSIONS, OWNERSHIP, KYC OR AUCTION
+RESULTS MUST BE VALIDATED BY LARAVEL.
+
+NEVER TRUST REACT FOR FINAL AUTHORITY.
+
+======================================================================
+34. FRONTEND SECURITY PRINCIPLE
+======================================================================
+
+React is the interface only.
+
+React can display:
+
+- Wallet balance
+- Bidding power
+- Current bid
+- User role
+- Order status
+
+But Laravel is the authority.
+
+Example:
+
+A malicious user opens browser developer tools and changes:
+
+biddingPower = 1000000
+
+This must do nothing.
+
+Laravel checks the real value in the database.
+
+======================================================================
+35. AUTHENTICATION
+======================================================================
+
+Required:
+
+- Secure password hashing
+- Email verification
+- Phone verification where needed
+- Proper Laravel API authentication
+- Secure cookie/token handling
+- Session expiration
+- Logout/revocation
+- Password reset protection
+- Rate limiting
+
+Never store plain-text passwords.
+
+======================================================================
+36. TWO-FACTOR AUTHENTICATION
+======================================================================
+
+Required or strongly recommended for:
+
+- Super Admin
+- Finance staff
+- Employees with sensitive access
+- Broker
+- Influencer
+- Logistics professional accounts
+
+Sensitive Admin actions may require re-authentication or 2FA.
+
+======================================================================
+37. ROLE-BASED ACCESS CONTROL
+======================================================================
+
+Every API request must check permission.
+
+Examples:
+
+Influencer:
+- Only own listings
+- Own customers
+- Own assigned orders
+
+Broker:
+- Only assigned orders unless higher permission
+
+Logistics:
+- Only own logistics requests/orders
+
+Seller:
+- Only own inventory
+
+Customer:
+- Only own wallet, bids and orders
+
+Finance:
+- Finance permissions only
+
+KYC:
+- KYC permissions only
+
+Super Admin:
+- Full control
+
+======================================================================
+38. OBJECT-LEVEL AUTHORIZATION
+======================================================================
+
+Critical.
+
+If Customer owns:
+
+/orders/123
+
+Changing the URL/API request to:
+
+/orders/124
+
+must NOT expose another Customer's order.
+
+Laravel must verify ownership on every request.
+
+Apply to:
+
+- Orders
+- Vehicles
+- Wallets
+- Bids
+- Invoices
+- Documents
+- KYC
+- Repair quotes
+- Logistics
+- Reviews
+- Messages
+
+======================================================================
+39. SUPER ADMIN SECURITY
+======================================================================
+
+Super Admin should have:
+
+- Strong password
+- Mandatory 2FA
+- Login alerts
+- Session history
+- Device/IP history
+- Session revocation
+- Restricted access to critical actions
+- Optional IP allow-list for highest-risk accounts
+- Re-authentication for dangerous actions
+
+High-risk actions:
+
+- Large refund
+- Wallet adjustment
+- Withdrawal approval
+- Security-ratio change
+- Auction rule change
+- Role/permission change
+- User suspension
+- Provider credential change
+
+======================================================================
+40. FINANCIAL LEDGER SECURITY
+======================================================================
+
+Never directly edit balances.
+
+Every financial change becomes a ledger entry.
+
+Use:
+
+- Database transactions
+- Row locking
+- Idempotency
+- Provider references
+- Audit logging
+
+Example:
+
+Deposit
+-> ledger credit
+
+Freeze Al Qaryah security
+-> Available debit
+-> Al Qaryah frozen credit
+
+Auction win
+-> Al Qaryah frozen debit
+-> Order allocated credit
+
+Refund
+-> Refund pending
+-> Refunded
+
+======================================================================
+41. BIDDING SECURITY
+======================================================================
+
+Bid flow:
+
+Customer clicks BID
+-> Laravel authenticates Customer
+-> Check account status
+-> Check KYC
+-> Check provider permissions
+-> Check auction-company security pool
+-> Check total power
+-> Check live exposure
+-> Check pre-bid exposure
+-> Check minimum next bid
+-> Atomically reserve exposure
+-> Send bid to provider
+-> Provider accepts/rejects
+-> Update exposure
+-> Write audit log
+-> Return result to React
+
+React never sends a bid directly to Al Qaryah/Marhaba/Emirates Auction.
+
+======================================================================
+42. DOUBLE-SPEND PROTECTION
+======================================================================
+
+Example:
+
+John has AED 20,000 available power.
+
+Two bid requests happen simultaneously.
+
+Each needs AED 15,000.
+
+Without locking:
+
+Both might succeed incorrectly.
+
+Correct:
+
+Laravel transaction/atomic lock
+-> First reserves AED 15,000
+-> Only AED 5,000 remains
+-> Second is rejected
+
+======================================================================
+43. AUCTION PROVIDER CREDENTIAL SECURITY
+======================================================================
+
+Auction API credentials stay only in Laravel/server environment.
+
+Never send to browser:
+
+- API secret
+- Private token
+- Master bidder credential
+- Signing key
+
+Store secrets in environment configuration.
+
+Never commit .env to GitHub.
+
+======================================================================
+44. PAYMENT SECURITY
+======================================================================
+
+Never trust:
+
+"Customer says payment succeeded."
+
+Laravel must verify with payment provider.
+
+Use:
+
+- Signed webhooks
+- Provider transaction IDs
+- Idempotency keys
+- Server-to-server verification
+
+Duplicate payment callback:
+
+Must create only one wallet credit.
+
+======================================================================
+45. KYC DOCUMENT SECURITY
+======================================================================
+
+Do not store passports/IDs openly under public_html.
+
+Use private storage.
+
+Documents should only be delivered through:
+
+- Authorized Laravel endpoint
+- Time-limited signed link
+- Permission check
+
+Track document access.
+
+======================================================================
+46. FILE UPLOAD SECURITY
+======================================================================
+
+Validate:
+
+- MIME type
+- Extension
+- File size
+- Filename
+- Image validity
+- PDF validity
+
+Reject executable scripts.
+
+Do not allow .php files in upload areas.
+
+Use malware scanning for sensitive uploads when possible.
+
+======================================================================
+47. RATE LIMITING
+======================================================================
+
+Protect:
+
+- Login
+- Registration
+- Password reset
+- OTP
+- Bid endpoint
+- Pre-bid endpoint
+- Payment endpoint
+- Contact form
+- Search abuse
+- Upload endpoint
+- KYC submission
+
+======================================================================
+48. CSRF / XSS / SQL INJECTION
+======================================================================
+
+Use Laravel/React security best practices.
+
+- Laravel ORM/query binding
+- Validate all input
+- Escape output
+- Avoid unsafe raw HTML
+- Use Content Security Policy where possible
+- Protect cookie-based flows from CSRF
+- Sanitize rich-text content
+
+======================================================================
+49. AUDIT LOGS
+======================================================================
+
+Audit:
+
+- Login
+- Logout
+- Failed logins
+- Role changes
+- KYC decisions
+- Bid attempts
+- Bid accepted/rejected
+- Exposure reserve/release
+- Auction wins
+- Wallet movements
+- Refunds
+- Withdrawals
+- Manual adjustments
+- Rule changes
+- Subscription changes
+- Operator assignment
+- Order status
+- Document access
+- Admin action
+- Provider configuration
+
+Audit records should not be casually editable.
+
+======================================================================
+50. BACKUPS
+======================================================================
+
+Required:
+
+- Automated daily database backup
+- File backup
+- Off-server backup
+- Backup retention policy
+- Periodic restore test
+
+A backup only on the same cPanel server is not enough.
+
+======================================================================
+51. DEVELOPMENT VS PRODUCTION
+======================================================================
+
+Separate:
+
+DEVELOPMENT
+STAGING
+PRODUCTION
+
+DemoAuctionProvider must not use:
+
+- Real customer money
+- Real provider secrets
+- Real production webhook keys
+
+Never copy production KYC data casually into development.
+
+======================================================================
+52. PRODUCTION ERROR HANDLING
+======================================================================
+
+Production must not show:
+
+- Laravel stack traces
+- SQL errors
+- Environment variables
+- API keys
+- Server paths
+
+Customer gets a safe error message.
+
+Detailed error goes to secure logs.
+
+======================================================================
+53. LOGIN AND FRAUD MONITORING
+======================================================================
+
+Monitor:
+
+- Repeated failed login
+- New device
+- New country
+- Impossible travel
+- Unusual withdrawal
+- Sudden power increase
+- Suspicious bidding pattern
+- Repeated failed payments
+- Multiple accounts using same identity/payment source
+
+Allow temporary risk restriction.
+
+======================================================================
+54. ACCOUNT SUSPENSION
+======================================================================
+
+If Influencer/Broker/Employee is suspended:
+
+- Revoke sessions
+- Prevent new activity
+- Remove sensitive access
+- Review open orders
+- Reassign active transactions
+- Preserve audit history
+
+Suspension must not make active Customer orders disappear.
+
+======================================================================
+55. EMERGENCY CONTROLS
+======================================================================
+
+Super Admin emergency controls:
+
+- Disable one auction provider
+- Disable all live bidding
+- Disable new security allocations
+- Disable withdrawals
+- Disable payments
+- Disable new registrations
+- Put platform in maintenance mode
+
+Use during:
+
+- Provider outage
+- Fraud
+- Security incident
+- Payment incident
+- Auction API mismatch
+
+======================================================================
+56. API OUTAGE SCENARIO
+======================================================================
+
+If Al Qaryah API goes offline:
+
+- Mark provider Degraded/Offline
+- Warn Customer
+- Stop unsafe new bidding
+- Do not blindly release exposure
+- Alert Admin
+- Reconcile provider state after reconnect
+- Only then resume
+
+======================================================================
+57. MAIN SCENARIOS
+======================================================================
+
+SCENARIO A - VEHICLE UNAVAILABLE
+
+Customer clicks Buy Now
+-> Operator checks seller
+-> Car sold
+-> Customer notified
+-> No final payment
+-> Order closed
+
+SCENARIO B - CUSTOMER OUTBID
+
+John highest AED 30,000
+-> Other bidder AED 31,000
+-> Provider confirms
+-> AED 30,000 exposure released
+
+SCENARIO C - PRE-BID
+
+John power AED 100,000
+-> Pre-bid max AED 40,000
+-> Available AED 60,000
+
+SCENARIO D - LIVE + PRE-BID
+
+Live AED 30,000
+Pre-bid AED 40,000
+-> Exposure AED 70,000
+-> Available AED 30,000
+
+SCENARIO E - MULTIPLE LANES
+
+Auction F:
+Lane A + Lane B
+
+John bids in both
+-> Both use same Al Qaryah power pool
+
+SCENARIO F - MULTIPLE EVENTS
+
+Auction F exposure AED 40,000
+Auction H exposure AED 30,000
+-> Same Al Qaryah pool
+-> Total AED 70,000
+
+SCENARIO G - BID TOO HIGH
+
+Available power AED 15,000
+New required exposure AED 20,000
+-> Block bid
+-> Ask Increase Power
+
+SCENARIO H - PROVIDER REJECTS BID
+
+Reserve exposure
+-> Send provider
+-> Rejected
+-> Release exposure
+-> Notify Customer
+
+SCENARIO I - CUSTOMER WINS
+
+Win AED 30,000
+-> Consume AED 7,500 security
+-> Remaining Al Qaryah security AED 17,500
+-> New power AED 70,000
+-> Payment task created
+
+SCENARIO J - CUSTOMER DEFAULTS
+
+Win
+-> Refuses payment
+-> Freeze security
+-> Suspend auction access
+-> Apply valid costs/penalties
+-> Dispute/collection if necessary
+
+SCENARIO K - REPAIR NEEDED
+
+Win/purchase
+-> Recovery
+-> Garage quote
+-> Customer approves
+-> Customer pays
+-> Repair
+-> Evidence
+-> Logistics
+
+SCENARIO L - LOGISTICS DECLINES
+
+Customer chooses Company A
+-> Decline
+-> Customer notified
+-> Choose Company B
+
+SCENARIO M - OPERATOR UNRESPONSIVE
+
+Influencer/Broker misses SLA
+-> Warning
+-> Admin escalation
+-> Reassign
+-> Customer notified
+
+SCENARIO N - PAYMENT CALLBACK DUPLICATED
+
+Provider sends success twice
+-> Idempotency check
+-> One wallet credit only
+
+SCENARIO O - SECURITY WITHDRAWAL
+
+Customer requests release
+-> Check no active bid/pre-bid/win/default/dispute
+-> Release if clean
+-> Block if obligation exists
+
+======================================================================
+58. SUPER ADMIN AUCTION SETTINGS
+======================================================================
+
+Per auction company:
+
+- Security percentage
+- Power multiplier/formula
+- External deposit requirement
+- Minimum next bid rules
+- Pre-bid allowed
+- Live bid allowed
+- Post-win payment percentage
+- Full-payment deadline
+- Free parking days
+- Storage fee/day
+- Grace period
+- Default deadline
+- Default penalty
+- Withdrawal rules
+- Platform service fee
+- Repair/no-repair service fee
+- Recovery rules
+- KYC requirement
+- Payment methods
+- Account suspension rules
+
+All settings should be versioned.
+
+======================================================================
+59. DATABASE CORE ENTITIES
+======================================================================
+
+users
+roles
+permissions
+customers
+sellers
+influencers
+brokers
+employees
+logistics_companies
+
+vehicles
+vehicle_media
+listings
+leads
+orders
+order_status_history
+
+auction_companies
+auction_events
+auction_lanes
+auction_lots
+auction_security_pools
+auction_power
+auction_bids
+auction_prebids
+auction_exposures
+auction_wins
+auction_invoices
+auction_payments
+gate_passes
+
+wallet_ledger
+payments
+refunds
+withdrawals
+
+repair_quotes
+repair_documents
+recovery_records
+handover_evidence
+
+logistics_routes
+logistics_orders
+logistics_status_history
+
+subscriptions
+notifications
+messages
+reviews
+disputes
+audit_logs
+settings
+
+======================================================================
+60. MVP DEVELOPMENT PLAN
+======================================================================
+
+PHASE 1 - CORE MARKETPLACE
+
+- Auth
+- Roles
+- Customer
+- Seller
+- Influencer registration + KYC + Admin approval
+- Broker creation by Super Admin only
+- Logistics registration + approval
+- Listings
+- Ask to Contact
+- Buy Now
+- Orders
+- Repair
+- Recovery
+- Logistics
+- Notifications
+- Super Admin
+
+PHASE 2 - DEMO AUCTION
+
+- Auction companies
+- Events
+- Lanes
+- Lots
+- DemoAuctionProvider
+- Separate security pools
+- Bidding power
+- Live bids
+- Pre-bids
+- Exposure engine
+- Multiple simultaneous bids
+- Top-up
+- Wins/losses
+- Payment tasks
+- Default simulation
+
+PHASE 3 - PAYMENTS AND SECURITY HARDENING
+
+- Production payment provider
+- KYC/compliance provider
+- Immutable ledger
+- 2FA
+- Audit
+- Rate limiting
+- Backup
+- Fraud/risk rules
+- Security testing
+- Incident controls
+
+PHASE 4 - REAL AUCTION PARTNERS
+
+- Al Qaryah B2B
+- Marhaba B2B
+- Emirates Auction B2B
+- Inventory feed
+- Live bidding
+- Results
+- Invoice
+- Payment
+- Gate pass
+
+PHASE 5 - SCALE
+
+- Mobile/PWA
+- VIN history
+- Market value
+- Delivered-cost calculator
+- Deal score
+- Advanced analytics
+- More logistics routes
+- More countries
+- More auction providers
+
+======================================================================
+61. PRODUCTION ACCEPTANCE CRITERIA
+======================================================================
+
+Before real-money production:
+
+- Customer cannot exceed available bidding power.
+- Simultaneous requests cannot double-spend exposure.
+- Pre-bids reserve maximum exposure.
+- Outbid exposure releases correctly.
+- Provider-rejected bids release correctly.
+- Separate auction pools never mix.
+- Winning order is created automatically.
+- Security consumption follows configured rules.
+- Customer receives exact amount due.
+- Finance receives automatic payment task.
+- Responsible operator assigned automatically.
+- All money movements are ledger-based.
+- Duplicate payment callback cannot duplicate money.
+- KYC files are private.
+- Admin and Finance have 2FA.
+- Unauthorized user cannot access another user's order.
+- Auction API keys are server-side only.
+- Production debug is disabled.
+- Daily off-server backups exist.
+- Restore has been tested.
+- Emergency bidding/payment/withdrawal kill switches work.
+- Audit trail exists for every critical action.
+
+======================================================================
+62. EXTERNAL ITEMS THAT MUST BE CONFIRMED
+======================================================================
+
+Before production with each auction company:
+
+- Corporate/master bidder permission
+- Underlying Customer model
+- API availability
+- Live bid API
+- Pre-bid API
+- Current bid API
+- Minimum increment API
+- Result API
+- Invoice API
+- Buyer/service fees
+- VAT
+- Document fees
+- Initial post-win payment
+- Full-payment deadline
+- Parking/storage rules
+- Default penalties
+- Gate pass/release
+- Export/ownership documents
+
+Payment/compliance:
+
+- UAE legal wallet structure
+- Regulated payment partner
+- Refund process
+- Withdrawal process
+- AML/KYC
+- Sanctions
+- Crypto funding structure
+- Supported countries
+
+======================================================================
+63. FINAL CORE PRINCIPLES
+======================================================================
+
+1. One responsible operator per transaction.
+
+2. Broker accounts are created only by Super Admin.
+
+3. Influencers self-register but require KYC and Super Admin approval.
+
+4. Sellers and Logistics Companies can self-register but require approval.
+
+5. React is frontend only.
+
+6. Laravel is the authority for money, bidding, permissions and KYC.
+
+7. MySQL is the primary database.
+
+8. cPanel is the preferred server-management environment.
+
+9. Laravel private files must not be exposed through public_html.
+
+10. One Customer wallet, separate frozen security pool per auction company.
+
+11. Bidding power is reusable within the same auction company.
+
+12. Live bids and pre-bids share the same provider-specific power pool.
+
+13. Every car the Customer could still win consumes exposure.
+
+14. Pre-bid maximum is reserved.
+
+15. Outbid exposure is released only after safe confirmation.
+
+16. Winning consumes security according to configured internal rules.
+
+17. External auction rules remain separate from internal UAE AUTO BAZAAR risk rules.
+
+18. Never guess official fees after a win.
+
+19. Never start repair/recovery/logistics without required approval/funding.
+
+20. Never let a Customer lose operational responsibility because an Influencer/Broker disappears.
+
+21. Never trust the browser for financial truth.
+
+22. Never expose auction/payment API secrets to React.
+
+23. Never directly edit financial balances.
+
+24. Never allow simultaneous actions to spend the same funds/power twice.
+
+25. Always maintain immutable audit and financial history.
+
+26. Always keep emergency controls.
+
+27. Security is not a later feature. Security is part of the architecture from day one.
+
+END OF MASTER PLAN
