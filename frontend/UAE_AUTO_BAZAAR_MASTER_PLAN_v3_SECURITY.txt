@@ -4,6 +4,11 @@ Marketplace + Auction Bidding + Recovery + Repair + Logistics + Security
 Technology: React.js + Laravel + MySQL + cPanel
 Date: 16 August 2026
 
+Platform control principle:
+The platform must stay provider-agnostic and fully admin-controlled. Admins should be
+able to configure OTP delivery, provider choice, API keys, messaging channels, and
+other service integrations without hard-coding any vendor-specific flow into the core app.
+
 ======================================================================
 1. PROJECT PURPOSE
 ======================================================================

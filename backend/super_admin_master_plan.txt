@@ -1,0 +1,435 @@
+UAE AUTO BAZAAR
+SUPER ADMIN MASTER PLAN v1.0
+Backend + React Admin Console
+Date: 17 August 2026
+
+======================================================================
+1. PURPOSE
+======================================================================
+
+The Super Admin area is the control center of the platform.
+
+It must let the highest-privilege user manage:
+
+- seller accounts
+- broker accounts
+- influencer accounts
+- logistics company accounts
+- customer risk and approvals
+- vehicle listings
+- categories and content
+- dashboard summaries
+- security and authentication settings
+- system configuration and integrations
+- audit trail and operational oversight
+
+The Super Admin is not just a viewer.
+
+The Super Admin is the platform owner/operator who approves, configures,
+overrides, suspends, reassigns, and monitors the marketplace.
+
+======================================================================
+2. CORE SUPER ADMIN PRINCIPLES
+======================================================================
+
+1. Super Admin has full visibility.
+2. Super Admin can approve or reject sensitive roles.
+3. Super Admin can reassign ownership when an operator fails.
+4. Super Admin controls platform settings from one place.
+5. Super Admin actions must be logged.
+6. Security-sensitive actions should require re-authentication or 2FA.
+7. The browser is never the source of truth for money, role, or approval state.
+8. Configuration must be editable without code changes where possible.
+9. The UI should be clean, fast, and operations-focused.
+10. The backend remains the authority for all decisions.
+
+======================================================================
+3. WHAT SUPER ADMIN MUST MANAGE
+======================================================================
+
+3.1 USER TYPES
+
+- Seller
+- Broker
+- Influencer
+- Logistics Company
+- Customer
+- Employee
+
+For each type, Super Admin should be able to:
+
+- view account profile
+- review documents
+- approve or reject
+- suspend or reactivate
+- reset access when needed
+- inspect activity history
+- see related orders/listings
+
+3.2 VEHICLE CONTENT
+
+Super Admin should be able to:
+
+- view all listings
+- publish or unpublish listings
+- remove bad or duplicate listings
+- reassign listing responsibility
+- review photos and vehicle details
+- inspect category usage
+
+3.3 CONFIGURATION
+
+Super Admin should be able to configure:
+
+- vehicle categories
+- platform fees
+- role permissions
+- account status rules
+- OTP/auth settings
+- password reset settings
+- notification channels
+- API/integration keys
+- future auction/security settings
+
+3.4 SECURITY AND COMPLIANCE
+
+Super Admin should be able to:
+
+- see login history
+- see token/session history
+- revoke sessions
+- view failed login attempts
+- view flagged accounts
+- review suspicious activity
+- force password reset
+- lock accounts
+
+3.5 AUDIT AND OVERRIDE
+
+Super Admin should be able to:
+
+- inspect all critical actions
+- see who approved or changed something
+- restore control when an operator disappears
+- override account assignments
+- reassign listings and pending work
+
+======================================================================
+4. SUPER ADMIN DASHBOARD MODULES
+======================================================================
+
+4.1 OVERVIEW
+
+Widgets:
+
+- total sellers
+- total brokers
+- total influencers
+- total logistics companies
+- total customers
+- total vehicles
+- pending approvals
+- active listings
+- flagged accounts
+- recent logins
+
+4.2 APPROVALS
+
+This module should show:
+
+- pending seller registrations
+- pending broker approvals
+- pending influencer approvals
+- pending logistics company approvals
+- pending document reviews
+- pending account reactivation requests
+
+4.3 LISTINGS
+
+This module should show:
+
+- all vehicles
+- drafts
+- pending review
+- published
+- sold
+- rejected
+- listings by seller/broker
+
+4.4 USERS
+
+This module should show:
+
+- account role
+- name
+- email
+- phone
+- documents
+- status
+- last login
+- activity count
+
+4.5 SETTINGS
+
+This module should expose:
+
+- categories
+- platform labels
+- feature toggles
+- messaging settings
+- email settings
+- password reset settings
+- future OTP provider settings
+
+4.6 AUDIT LOGS
+
+This module should allow filtering by:
+
+- action type
+- user
+- role
+- date range
+- IP address
+- entity type
+
+======================================================================
+5. SUPER ADMIN WORKFLOWS
+======================================================================
+
+5.1 SELLER APPROVAL
+
+Seller registers
+-> status becomes pending
+-> Super Admin reviews profile
+-> documents are checked
+-> approve or reject
+-> seller gets active access
+
+5.2 BROKER CREATION
+
+Broker cannot self-create.
+
+Flow:
+
+Super Admin creates broker
+-> profile is completed
+-> documents are uploaded
+-> service price is set
+-> languages/contact info are stored
+-> broker becomes active
+
+5.3 LISTING MODERATION
+
+Seller or broker creates listing
+-> listing enters draft or pending review
+-> Super Admin reviews if required
+-> publish or reject
+
+5.4 ACCOUNT REASSIGNMENT
+
+If an operator disappears:
+
+-> Super Admin sees open assignments
+-> reassigns listing/order responsibility
+-> logs the action
+
+5.5 SYSTEM SETTINGS UPDATE
+
+Super Admin changes:
+
+-> fee
+-> approval rule
+-> category
+-> toggle
+
+The system must save:
+
+-> old value
+-> new value
+-> who changed it
+-> timestamp
+
+======================================================================
+6. REQUIRED SUPER ADMIN PAGES
+======================================================================
+
+- Login
+- Two-factor challenge
+- Dashboard home
+- Seller approvals
+- Broker management
+- Influencer approvals
+- Logistics company approvals
+- Customer management
+- Listings moderation
+- Vehicle categories
+- Documents review
+- Audit logs
+- Login history
+- Security settings
+- Integration settings
+- Notification settings
+- Role and permission overview
+- Emergency controls
+
+======================================================================
+7. BACKEND OBJECTS NEEDED
+======================================================================
+
+Core entities:
+
+- users
+- roles
+- permissions
+- user_documents
+- vehicles
+- vehicle_photos
+- categories
+- settings
+- audit_logs
+- login_events
+- approvals
+- notifications
+- api_access_tokens
+
+Useful fields for admin oversight:
+
+- status
+- approved_by
+- approved_at
+- rejected_reason
+- suspended_reason
+- last_login_at
+- last_login_ip
+- last_login_user_agent
+
+======================================================================
+8. API DESIGN DIRECTION
+======================================================================
+
+The frontend should talk to backend routes such as:
+
+- GET /api/dashboards/super-admin
+- GET /api/admin/users
+- GET /api/admin/users/{id}
+- PATCH /api/admin/users/{id}/approve
+- PATCH /api/admin/users/{id}/reject
+- PATCH /api/admin/users/{id}/suspend
+- PATCH /api/admin/users/{id}/reactivate
+- GET /api/admin/listings
+- PATCH /api/admin/listings/{id}/publish
+- PATCH /api/admin/listings/{id}/reject
+- GET /api/admin/audit-logs
+- GET /api/admin/settings
+- PATCH /api/admin/settings
+
+The final route names can be adjusted,
+but the structure should stay admin-first and resource-oriented.
+
+======================================================================
+9. SECURITY REQUIREMENTS
+======================================================================
+
+Super Admin security must be stronger than normal users.
+
+Required:
+
+- strong password
+- 2FA
+- session history
+- token revocation
+- re-authentication for dangerous actions
+- rate limiting
+- audit logging
+- optional IP restrictions later
+
+High-risk actions:
+
+- approve sensitive accounts
+- change platform fees
+- edit system settings
+- suspend users
+- revoke tokens
+- delete or hide listings
+
+======================================================================
+10. IMPLEMENTATION PHASES
+======================================================================
+
+PHASE 1 - ADMIN FOUNDATION
+
+- Super Admin login
+- dashboard summary
+- seller approvals
+- broker management
+- listing moderation
+
+PHASE 2 - OPERATOR CONTROL
+
+- influencers
+- logistics companies
+- customer oversight
+- reassignment flows
+- audit log viewer
+
+PHASE 3 - PLATFORM SETTINGS
+
+- categories
+- fees
+- notification settings
+- auth and OTP settings
+- integration settings
+
+PHASE 4 - SECURITY HARDENING
+
+- 2FA
+- session history
+- login tracking
+- risk alerts
+- dangerous-action re-authentication
+
+PHASE 5 - OPERATIONS SCALE
+
+- reports
+- exports
+- analytics
+- bulk moderation
+- advanced filters
+
+======================================================================
+11. MVP SUPER ADMIN PRIORITY ORDER
+======================================================================
+
+1. Dashboard summary
+2. Seller approval flow
+3. Broker management
+4. Vehicle category management
+5. Listing moderation
+6. Audit logs
+7. Security basics
+8. Settings pages
+
+======================================================================
+12. SUCCESS CRITERIA
+======================================================================
+
+The Super Admin module is ready for MVP when:
+
+- pending sellers can be approved or rejected
+- brokers can be created only by Super Admin
+- listings can be reviewed and moderated
+- basic dashboard stats are visible
+- admins can see recent users and listings
+- system changes are logged
+- protected admin endpoints reject unauthorized access
+
+======================================================================
+13. FINAL RULE
+======================================================================
+
+Everything in the platform should be recoverable by Super Admin.
+
+If a seller, broker, influencer, or employee fails,
+Super Admin must be able to take over without losing the workflow.
+
+END OF MASTER PLAN

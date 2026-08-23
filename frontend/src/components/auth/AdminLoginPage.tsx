@@ -1,0 +1,2 @@
+export { AdminLoginPage } from "./AuthPages";
+

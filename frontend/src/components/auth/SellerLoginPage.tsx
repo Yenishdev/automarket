@@ -1,0 +1,2 @@
+export { SellerLoginPage } from "./AuthPages";
+

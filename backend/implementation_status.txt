@@ -1,0 +1,97 @@
+Platform control principle:
+The platform must stay provider-agnostic and fully admin-controlled. Admins should be able to configure OTP delivery, provider choice, API keys, messaging channels, and other service integrations without hard-coding any vendor-specific flow into the core app.
+
+Implementation Status
+====================
+
+Completed:
+- Added API route loading to the Laravel bootstrap.
+- Added CORS config for React dev origins on ports 3000 and 5173.
+- Added backend models for vehicle categories, vehicles, and vehicle photos.
+- Added seller, broker, and super admin dashboard API endpoints.
+- Added vehicle listing create/show/list endpoints with image upload support.
+- Added database migrations for user roles/profile fields, vehicle categories, vehicles, and vehicle photos.
+- Seeded default vehicle categories: Sedan, Hatchback, Van, SUV.
+- Seeded starter accounts for super admin, broker, and seller.
+- Verified the new `/api` routes are registered in Laravel.
+- Added broker and seller profile fields for contact info, documents, languages, service price, ratings, and handled-car counts.
+- Updated dashboard payloads to expose the new broker and seller profile fields.
+- Allowed both brokers and sellers to create vehicle listings.
+- Added seeded example data for broker and seller profile fields.
+- Built the React frontend shell for seller registration and Super Admin dashboard.
+- Added frontend category selection, seller profile form, car listing form, and image preview support.
+- Added frontend dashboard cards for Super Admin metrics, categories, recent users, and recent listings.
+- Verified the React frontend production build succeeds.
+
+Notes:
+- Vehicle photos are stored on the public disk and exposed through generated URLs.
+- React frontend still needs to call the new API endpoints and render the dashboards.
+- This backend slice is intentionally basic and ready for the next pass of auth and role protection.
+- The database still needs migrations run before the new tables can be used.
+- Seller registration is currently a frontend capture flow; the backend account-creation endpoint still needs to be added.
+
+Appended:
+- Added seller auth backend routes for register, login, remember me, forgot password, reset password, me, and logout.
+- Added a lightweight API access token model, table, and middleware for bearer-token authentication.
+- Added seller registration logic that creates a pending seller account.
+- Added seller login logic with token expiry that respects the remember-me option.
+- Added seller forgot-password and password-reset flows using Laravel's password broker.
+- Verified the seller auth API routes are registered in Laravel.
+- Verified `php artisan test` still passes after adding the auth slice.
+- Added unique seller phone enforcement at the database and validation layers.
+- Added login audit tracking for last login time, IP address, user agent, and device label.
+- Verified `php artisan test` still passes after the seller uniqueness and login audit changes.
+- Added seller OTP request and verification endpoints with Resend email delivery.
+- Added OTP request persistence, expiry handling, and one-time consumption before seller account creation.
+- Added a backend OTP delivery service, OTP config file, and Resend env placeholders.
+- Wired the frontend seller flow to use the backend OTP send, verify, and register sequence.
+- Added OTP feature tests; the current local test run is blocked by a missing SQLite PDO driver in this PHP environment.
+- Added clearer OTP step feedback so verify now shows sending, verifying, account creation, and success states in the modal flow.
+- Drafted a dedicated Super Admin master plan covering approvals, moderation, settings, security, audit logs, and phased implementation.
+- Added the Super Admin master plan document at `super_admin_master_plan.txt`.
+- Added Super Admin backend auth routes for login, me, and logout using the shared API token model.
+- Protected the Super Admin dashboard endpoint with token authentication and role checks.
+- Added backend Super Admin dashboard data for pending approvals and security overview metrics.
+- Added a Super Admin login screen and protected dashboard experience in the React UI.
+- Added Super Admin logout handling and local token storage in the frontend.
+- Verified the React frontend production build succeeds after the Super Admin UI update.
+- Verified the new admin API routes are registered in Laravel.
+- `php artisan test` still fails in this environment because the SQLite PDO driver is missing from the local PHP runtime.
+- Added `credentials.txt` with the Super Admin login route and seeded development credentials.
+- Tightened the Super Admin login modal width in the React UI.
+- Added a real Super Admin dashboard shell with sidebar navigation and top navbar.
+- Compactified the Super Admin dashboard cards and stats so the data reads smaller on screen.
+- Tightened the Super Admin login modal width further after the UI review.
+- Reworked the Super Admin dashboard shell to follow the same full-height sidebar and topbar concept used in the separate `admin-ui` project, with a mobile overlay and smaller dashboard content spacing.
+- Verified the React frontend production build still succeeds after the admin shell refresh.
+- Simplified the Super Admin shell into a more regular admin layout with a standard icon sidebar, search-style navbar, and cleaner top actions.
+- Removed the external icon dependency and converted the Super Admin sidebar and navbar to a pure local UI so the layout stays regular and the build remains self-contained.
+- Rebuilt the Super Admin sidebar into a split rail-plus-panel layout inspired by the reference image, with a narrow shortcut rail, a wider menu panel, search, tabs, and a session card.
+- Reworked the Super Admin sidebar to be attached to the left edge of the viewport with a slimmer fixed rail-plus-panel structure, and kept the main content offset beside it like a proper admin sidebar.
+- Verified the React frontend production build still succeeds after the attached-left sidebar update.
+- Reworked the Super Admin sidebar again with real inline SVG icons, a cleaner fixed left rail, a nested settings subnav, and tighter spacing so it reads like a proper admin sidebar instead of a floating panel.
+- Verified the React frontend production build still succeeds after the deeper sidebar cleanup.
+- Finalized the Super Admin sidebar as a slimmer fixed left panel with cleaner spacing, a simpler footer profile area, and a less crowded topbar so the dashboard reads more like a proper admin layout.
+- Verified the React frontend production build still succeeds after the final sidebar refinement.
+- Added a local Tailwind Vite build so the frontend uses a bundled stylesheet instead of any CSS CDN.
+- Removed the Google Fonts and flag image CDN dependencies from the frontend styling flow so the UI can work without remote CDN access.
+- Verified the React frontend production build still succeeds after the local Tailwind and CDN cleanup.
+- Refactored the Super Admin sidebar and topbar to use more Tailwind utility classes for layout and spacing, while keeping the local bundled stylesheet.
+- Verified the React frontend production build still succeeds after the Tailwind utility cleanup.
+- Moved `#settings` to a dedicated top-of-page settings panel so the admin dashboard no longer jumps to a cramped bottom card view.
+- Slimmed the fixed left sidebar and aligned the main content column to the narrower panel for a cleaner dashboard shape.
+- Verified the React frontend production build still succeeds after the settings layout fix.
+- Reworked the admin dashboard into a true docked left sidebar with an edge collapse/expand arrow, icon-only compact mode, and no overlay drawer behavior.
+- Added overflow-x guards so the admin dashboard stays full width without sideways scrolling.
+- Verified the React frontend production build still succeeds after the docked sidebar and overflow fix.
+- Refined the docked admin sidebar into a more regular wide/mini toggle layout with a slightly wider open state, a cleaner 84px icon rail when collapsed, and smoother sidebar proportions.
+- Verified the React frontend production build still succeeds after the sidebar refinement.
+- Removed the mini toggle sidebar shell and replaced it with a regular simple fixed left sidebar plus a standard content column.
+- Verified the React frontend production build still succeeds after the sidebar simplification.
+
+Next recommended steps:
+- Add authentication and role-based middleware.
+- Build the React seller, broker, and super admin dashboards against these endpoints.
+- Add edit/delete flows for vehicles and image management.
+- Add approval/status workflows for sellers and brokers.
+

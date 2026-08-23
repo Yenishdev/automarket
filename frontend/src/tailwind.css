@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  --bg: #08111d;
+  --bg-2: #0d1728;
+  --panel: rgba(10, 19, 34, 0.88);
+  --panel-strong: rgba(14, 27, 48, 0.96);
+  --border: rgba(168, 196, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.12);
+  --text: #f3f7ff;
+  --muted: #9fb0ce;
+  --accent: #f7b95c;
+  --accent-2: #5ed7c8;
+  --accent-3: #7aa2ff;
+  --danger: #ff8f8f;
+  --shadow: 0 28px 70px rgba(0, 0, 0, 0.38);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(94, 215, 200, 0.14), transparent 24%),
+    radial-gradient(circle at top right, rgba(247, 185, 92, 0.18), transparent 24%),
+    radial-gradient(circle at 70% 10%, rgba(122, 162, 255, 0.18), transparent 20%),
+    linear-gradient(180deg, #050912 0%, var(--bg) 52%, #09101a 100%);
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  width: 100%;
+}

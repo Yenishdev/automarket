@@ -8,9 +8,22 @@
       content="UAE Auto Bazaar - a cross-border automotive marketplace for listings, auctions, recovery, repair, and logistics."
     />
     <title>UAE Auto Bazaar</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
     <div id="root"></div>
+    <div
+      class="gtranslate_wrapper"
+      style="visibility: hidden; position: absolute; top: 0; left: 0; width: 1px; height: 1px; overflow: hidden"
+    ></div>
+    <script>
+      window.gtranslateSettings = {
+        default_language: "en",
+        languages: ["en", "ar", "hi", "ur", "ru", "fr"],
+        wrapper_selector: ".gtranslate_wrapper",
+      };
+    </script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/dwf.js" defer></script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

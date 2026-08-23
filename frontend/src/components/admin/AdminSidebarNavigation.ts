@@ -1,0 +1,241 @@
+import type { LucideIcon } from "lucide-react";
+import {
+  Activity,
+  BookOpen,
+  Box,
+  CarFront,
+  Clock3,
+  Cpu,
+  FileCheck2,
+  FileText,
+  Gauge,
+  Gift,
+  Globe,
+  HardDriveUpload,
+  KeyRound,
+  LayoutDashboard,
+  List,
+  Mail,
+  Map,
+  Megaphone,
+  MessageSquare,
+  Percent,
+  PlugZap,
+  ReceiptText,
+  RefreshCcw,
+  ScanSearch,
+  Settings2,
+  Shield,
+  ShieldAlert,
+  ShieldCheck,
+  Sparkles,
+  Star,
+  Target,
+  Truck,
+  UserCog,
+  UserRound,
+  Users,
+  Webhook,
+  WalletCards,
+  Workflow,
+  Building2,
+  CalendarClock,
+  Bell,
+  Image as ImageIcon,
+} from "lucide-react";
+
+export type AdminSidebarItem = {
+  id: string;
+  label: string;
+  icon: LucideIcon;
+  badge?: string;
+};
+
+export type AdminSidebarGroup = {
+  label: string;
+  items: readonly AdminSidebarItem[];
+  children?: readonly AdminSidebarItem[];
+};
+
+export const adminSidebarGroups: readonly AdminSidebarGroup[] = [
+  {
+    label: "Overview",
+    items: [],
+    children: [
+      { id: "dashboard", label: "Dashboard", icon: LayoutDashboard },
+      { id: "command-center", label: "Command Center", icon: Gauge },
+      { id: "activity-feed", label: "Activity Feed", icon: Activity },
+    ],
+  },
+  {
+    label: "Marketplace",
+    items: [
+      { id: "approvals", label: "Approvals", icon: FileCheck2, badge: "17" },
+      { id: "listings", label: "Listings", icon: List },
+      { id: "vehicles", label: "Vehicles", icon: CarFront },
+      { id: "categories", label: "Categories", icon: Sparkles },
+      { id: "makes-models", label: "Makes & Models", icon: Box },
+      { id: "leads", label: "Leads", icon: Target },
+    ],
+  },
+  {
+    label: "Users",
+    items: [
+      { id: "all-users", label: "All Users", icon: Users },
+      { id: "sellers", label: "Sellers", icon: UserRound },
+      { id: "brokers", label: "Brokers", icon: UserCog },
+      { id: "customers", label: "Customers", icon: UserRound },
+      { id: "influencers", label: "Influencers", icon: Megaphone },
+      { id: "logistics-companies", label: "Logistics Companies", icon: Truck },
+      { id: "employees", label: "Employees", icon: Building2 },
+      { id: "admins", label: "Admins", icon: Shield },
+    ],
+  },
+  {
+    label: "Approvals",
+    items: [
+      { id: "seller-approvals", label: "Seller Approvals", icon: ShieldCheck },
+      { id: "broker-approvals", label: "Broker Approvals", icon: ShieldCheck },
+      { id: "documents", label: "Documents", icon: FileCheck2 },
+      { id: "approval-listings", label: "Listings", icon: ScanSearch },
+      { id: "companies", label: "Companies", icon: Building2 },
+      { id: "reactivation-requests", label: "Reactivation Requests", icon: RefreshCcw },
+      { id: "verification-queue", label: "Verification Queue", icon: ScanSearch },
+    ],
+  },
+  {
+    label: "Operations",
+    items: [
+      { id: "leads", label: "Leads", icon: Target },
+      { id: "assignments", label: "Assignments", icon: Workflow },
+      { id: "orders", label: "Orders", icon: ReceiptText },
+      { id: "logistics", label: "Logistics", icon: Truck },
+      { id: "disputes", label: "Disputes", icon: ShieldAlert },
+      { id: "reports", label: "Reports", icon: FileText },
+      { id: "fraud-risk", label: "Fraud / Risk", icon: ShieldAlert },
+    ],
+  },
+  {
+    label: "Finance",
+    items: [
+      { id: "fees", label: "Fees", icon: Percent },
+      { id: "commissions", label: "Commissions", icon: WalletCards },
+      { id: "transactions", label: "Transactions", icon: ReceiptText },
+      { id: "payments", label: "Payments", icon: WalletCards },
+      { id: "refunds", label: "Refunds", icon: RefreshCcw },
+      { id: "payouts", label: "Payouts", icon: WalletCards },
+      { id: "invoices", label: "Invoices", icon: FileText },
+      { id: "wallets", label: "Wallets", icon: WalletCards },
+      { id: "taxes", label: "Taxes", icon: Percent },
+    ],
+  },
+  {
+    label: "Marketing",
+    items: [
+      { id: "promotions", label: "Promotions", icon: Megaphone },
+      { id: "coupons", label: "Coupons", icon: Gift },
+      { id: "banners", label: "Banners", icon: ImageIcon },
+      { id: "homepage", label: "Homepage", icon: LayoutDashboard },
+      { id: "featured-cars", label: "Featured Cars", icon: Star },
+      { id: "campaigns", label: "Campaigns", icon: Target },
+      { id: "referrals", label: "Referrals", icon: Users },
+      { id: "marketing-influencers", label: "Influencers", icon: Megaphone },
+    ],
+  },
+  {
+    label: "Communication",
+    items: [
+      { id: "notifications", label: "Notifications", icon: Bell },
+      { id: "email", label: "Email", icon: Mail },
+      { id: "sms", label: "SMS", icon: MessageSquare },
+      { id: "whatsapp", label: "WhatsApp", icon: MessageSquare },
+      { id: "push-notifications", label: "Push Notifications", icon: Bell },
+      { id: "templates", label: "Templates", icon: FileText },
+      { id: "broadcasts", label: "Broadcasts", icon: Megaphone },
+    ],
+  },
+  {
+    label: "Content",
+    items: [
+      { id: "pages", label: "Pages", icon: FileText },
+      { id: "faq", label: "FAQ", icon: BookOpen },
+      { id: "blog-guides", label: "Blog / Guides", icon: BookOpen },
+      { id: "languages", label: "Languages", icon: Globe },
+      { id: "translations", label: "Translations", icon: Globe },
+      { id: "seo", label: "SEO", icon: ScanSearch },
+      { id: "footer", label: "Footer", icon: FileText },
+      { id: "navigation", label: "Navigation", icon: LayoutDashboard },
+    ],
+  },
+  {
+    label: "Configuration",
+    items: [
+      { id: "general", label: "General", icon: Settings2 },
+      { id: "marketplace-config", label: "Marketplace", icon: CarFront },
+      { id: "listings-config", label: "Listings", icon: List },
+      { id: "pricing", label: "Pricing", icon: Percent },
+      { id: "approval-rules", label: "Approval Rules", icon: ShieldCheck },
+      { id: "user-rules", label: "User Rules", icon: Users },
+      { id: "auctions", label: "Auctions", icon: Target },
+      { id: "logistics-config", label: "Logistics", icon: Truck },
+      { id: "countries", label: "Countries", icon: Globe },
+      { id: "currencies", label: "Currencies", icon: WalletCards },
+      { id: "languages-config", label: "Languages", icon: Globe },
+      { id: "feature-flags", label: "Feature Flags", icon: PlugZap },
+    ],
+  },
+  {
+    label: "Integrations",
+    items: [
+      { id: "otp-providers", label: "OTP Providers", icon: KeyRound },
+      { id: "email-providers", label: "Email Providers", icon: Mail },
+      { id: "sms-providers", label: "SMS Providers", icon: MessageSquare },
+      { id: "whatsapp-integrations", label: "WhatsApp", icon: MessageSquare },
+      { id: "payment-gateways", label: "Payment Gateways", icon: WalletCards },
+      { id: "storage", label: "Storage", icon: HardDriveUpload },
+      { id: "analytics", label: "Analytics", icon: Activity },
+      { id: "maps", label: "Maps", icon: Map },
+      { id: "captcha", label: "Captcha", icon: Shield },
+      { id: "external-apis", label: "External APIs", icon: Cpu },
+      { id: "webhooks", label: "Webhooks", icon: Webhook },
+    ],
+  },
+  {
+    label: "Security",
+    items: [
+      { id: "authentication", label: "Authentication", icon: KeyRound },
+      { id: "2fa", label: "2FA", icon: ShieldCheck },
+      { id: "sessions", label: "Sessions", icon: Clock3 },
+      { id: "login-history", label: "Login History", icon: Activity },
+      { id: "ip-rules", label: "IP Rules", icon: ShieldAlert },
+      { id: "rate-limits", label: "Rate Limits", icon: Gauge },
+      { id: "fraud-rules", label: "Fraud Rules", icon: ShieldAlert },
+      { id: "api-tokens", label: "API Tokens", icon: KeyRound },
+    ],
+  },
+  {
+    label: "Administration",
+    items: [
+      { id: "admin-users", label: "Admin Users", icon: Users },
+      { id: "roles", label: "Roles", icon: UserCog },
+      { id: "permissions", label: "Permissions", icon: Shield },
+      { id: "audit-logs", label: "Audit Logs", icon: FileText },
+      { id: "system-logs", label: "System Logs", icon: FileText },
+      { id: "queue-jobs", label: "Queue / Jobs", icon: Workflow },
+      { id: "scheduled-tasks", label: "Scheduled Tasks", icon: CalendarClock },
+      { id: "backups", label: "Backups", icon: HardDriveUpload },
+      { id: "maintenance", label: "Maintenance", icon: Settings2 },
+    ],
+  },
+  {
+    label: "Developer / System",
+    items: [
+      { id: "environment", label: "Environment", icon: Cpu },
+      { id: "api", label: "API", icon: FileText },
+      { id: "system-webhooks", label: "Webhooks", icon: Webhook },
+      { id: "cache", label: "Cache", icon: HardDriveUpload },
+      { id: "health", label: "Health", icon: Activity },
+      { id: "system-feature-flags", label: "Feature Flags", icon: PlugZap },
+    ],
+  },
+] as const;
